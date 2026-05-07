@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-small">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                    <span>CampusConnect</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item active" data-page="dashboard">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+                        <rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+                    </svg>
+                    <span>Dashboard</span>
+                </a>
+                <a href="students.html" class="nav-item" data-page="students">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <span>Students</span>
+                </a>
+                <a href="attendance.html" class="nav-item" data-page="attendance">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                        <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+                        <path d="M9 14l2 2 4-4"/>
+                    </svg>
+                    <span>Attendance</span>
+                </a>
+                <a href="notices.html" class="nav-item" data-page="notices">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                    </svg>
+                    <span>Notices</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="admin-info">
+                    <div class="admin-avatar">A</div>
+                    <span id="adminNameSidebar">Admin</span>
+                </div>
+                <button id="logoutBtn" class="btn-logout" title="Logout">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                        <polyline points="16 17 21 12 16 7"/>
+                        <line x1="21" y1="12" x2="9" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h2>Dashboard</h2>
+                <p class="header-subtitle">Welcome back, <span id="adminNameHeader">Admin</span></p>
+            </header>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card stat-students">
+                    <div class="stat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="statStudents">0</h3>
+                        <p>Total Students</p>
+                    </div>
+                </div>
+                <div class="stat-card stat-attendance">
+                    <div class="stat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="statPresent">0</h3>
+                        <p>Present Today</p>
+                    </div>
+                </div>
+                <div class="stat-card stat-notices">
+                    <div class="stat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="statNotices">0</h3>
+                        <p>Active Notices</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="dashboard-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Recent Students</h3>
+                        <a href="students.html" class="btn-link">View All</a>
+                    </div>
+                    <div class="card-body">
+                        <div id="recentStudents" class="recent-list">
+                            <p class="empty-state">Loading...</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Latest Notices</h3>
+                        <a href="notices.html" class="btn-link">View All</a>
+                    </div>
+                    <div class="card-body">
+                        <div id="recentNotices" class="recent-list">
+                            <p class="empty-state">Loading...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        checkAuth();
+        loadDashboard();
+
+        async function loadDashboard() {
+            try {
+                // Load stats
+                const stats = await API.getStats();
+                document.getElementById('statStudents').textContent = stats.totalStudents || 0;
+                document.getElementById('statPresent').textContent = stats.presentToday || 0;
+                document.getElementById('statNotices').textContent = stats.activeNotices || 0;
+
+                // Load recent students
+                const students = await API.getStudents();
+                const recentStudentsDiv = document.getElementById('recentStudents');
+                if (students.length > 0) {
+                    recentStudentsDiv.innerHTML = students.slice(0, 5).map(s => `
+                        <div class="recent-item">
+                            <div class="recent-avatar">${s.firstName.charAt(0)}${s.lastName.charAt(0)}</div>
+                            <div class="recent-info">
+                                <strong>${s.firstName} ${s.lastName}</strong>
+                                <span>${s.department} - Sem ${s.semester}</span>
+                            </div>
+                            <span class="badge">${s.studentId}</span>
+                        </div>
+                    `).join('');
+                } else {
+                    recentStudentsDiv.innerHTML = '<p class="empty-state">No students registered yet</p>';
+                }
+
+                // Load recent notices
+                const notices = await API.getNotices();
+                const recentNoticesDiv = document.getElementById('recentNotices');
+                if (notices.length > 0) {
+                    recentNoticesDiv.innerHTML = notices.slice(0, 5).map(n => `
+                        <div class="recent-item">
+                            <div class="recent-avatar notice-avatar">${n.category.charAt(0)}</div>
+                            <div class="recent-info">
+                                <strong>${n.title}</strong>
+                                <span>${n.category} - ${formatDate(n.postedAt)}</span>
+                            </div>
+                        </div>
+                    `).join('');
+                } else {
+                    recentNoticesDiv.innerHTML = '<p class="empty-state">No notices posted yet</p>';
+                }
+            } catch (err) {
+                console.error('Dashboard load error:', err);
+            }
+        }
+
+        function formatDate(dateStr) {
+            if (!dateStr) return '';
+            const d = new Date(dateStr);
+            return d.toLocaleDateString();
+        }
+    </script>
+</body>
+</html>

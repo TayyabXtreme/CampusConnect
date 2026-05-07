@@ -1,0 +1,50 @@
+student_id,first_name,last_name,email,department,semester,phone
+23BSAI001,Munib Ur Rehman,Memon,munib.memon@ai.edu.pk,AI,1,0300000001
+23BSAI002,Rida,Batool,rida.batool@ai.edu.pk,AI,1,0300000002
+23BSAI003,Tayyab,Arshad,tayyab.arshad@ai.edu.pk,AI,1,0300000003
+23BSAI004,Abdul,Moiz,abdul.moiz@ai.edu.pk,AI,1,0300000004
+23BSAI005,Abdul,Ahad,abdul.ahad@ai.edu.pk,AI,1,0300000005
+23BSAI006,Abrar,Hussain,abrar.hussain@ai.edu.pk,AI,1,0300000006
+23BSAI007,Ali,Reza,ali.reza@ai.edu.pk,AI,1,0300000007
+23BSAI008,Rohan,Ahmed,rohan.ahmed@ai.edu.pk,AI,1,0300000008
+23BSAI009,Ghulam,Muhammad,ghulam.muhammad@ai.edu.pk,AI,1,0300000009
+23BSAI010,Muhammad Taha,Aamir,muhammadtaha.aamir@ai.edu.pk,AI,1,0300000010
+23BSAI011,Aftab,Mustafa,aftab.mustafa@ai.edu.pk,AI,1,0300000011
+23BSAI012,Laiba,,laiba@ai.edu.pk,AI,1,0300000012
+23BSAI013,Aisha,,aisha@ai.edu.pk,AI,1,0300000013
+23BSAI014,Jawad,,jawad@ai.edu.pk,AI,1,0300000014
+23BSAI015,Abdul,Samad,abdul.samad@ai.edu.pk,AI,1,0300000015
+23BSAI016,Sobia,,sobia@ai.edu.pk,AI,1,0300000016
+23BSAI017,Muhammad,Muzammil,muhammad.muzammil@ai.edu.pk,AI,1,0300000017
+23BSAI018,Minahil,,minahil@ai.edu.pk,AI,1,0300000018
+23BSAI019,Aqeel,,aqeel@ai.edu.pk,AI,1,0300000019
+23BSAI020,Muhammad,Arslan,muhammad.arslan@ai.edu.pk,AI,1,0300000020
+23BSAI021,Aliza,,aliza@ai.edu.pk,AI,1,0300000021
+23BSAI022,Mustafa,,mustafa@ai.edu.pk,AI,1,0300000022
+23BSAI023,Jatan,Kumar,jatan.kumar@ai.edu.pk,AI,1,0300000023
+23BSAI024,Aman,Deep,aman.deep@ai.edu.pk,AI,1,0300000024
+23BSAI025,Anmol,Kumari,anmol.kumari@ai.edu.pk,AI,1,0300000025
+23BSAI026,Khan,Muhammad,khan.muhammad@ai.edu.pk,AI,1,0300000026
+23BSAI027,Shafaque,,shafaque@ai.edu.pk,AI,1,0300000027
+23BSAI028,Kiran,,kiran@ai.edu.pk,AI,1,0300000028
+23BSAI029,Tehmina,Fatima,tehmina.fatima@ai.edu.pk,AI,1,0300000029
+23BSAI031,Assadullah,,assadullah@ai.edu.pk,AI,1,0300000031
+23BSAI032,Muhammad,Anees,muhammad.anees@ai.edu.pk,AI,1,0300000032
+23BSAI033,Salahuddin,,salahuddin@ai.edu.pk,AI,1,0300000033
+23BSAI034,Muhammad,Naseebullah,muhammad.naseebullah@ai.edu.pk,AI,1,0300000034
+23BSAI035,Sumera,,sumera@ai.edu.pk,AI,1,0300000035
+23BSAI036,Jam Hasnain,Mustafa,jamhasnain.mustafa@ai.edu.pk,AI,1,0300000036
+23BSAI037,Hadeed,Hyder,hadeed.hyder@ai.edu.pk,AI,1,0300000037
+23BSAI038,Syed Mudassir Ali,Shah,syedmudassirali.shah@ai.edu.pk,AI,1,0300000038
+23BSAI039,Hadia,,hadia@ai.edu.pk,AI,1,0300000039
+23BSAI040,Muhammad,Faisal,muhammad.faisal@ai.edu.pk,AI,1,0300000040
+23BSAI041,Muhammad Hassan,Jandan,muhammadhassan.jandan@ai.edu.pk,AI,1,0300000041
+23BSAI042,Ayaz,Ahmed,ayaz.ahmed@ai.edu.pk,AI,1,0300000042
+23BSAI043,Muhammad,Usman,muhammad.usman@ai.edu.pk,AI,1,0300000043
+23BSAI044,Afaque,Ahmed,afaque.ahmed@ai.edu.pk,AI,1,0300000044
+23BSAI045,Fida,Hussain,fida.hussain@ai.edu.pk,AI,1,0300000045
+23BSAI046,Muhammad,Qavi,muhammad.qavi@ai.edu.pk,AI,1,0300000046
+23BSAI047,Mahender,Kumar,mahender.kumar@ai.edu.pk,AI,1,0300000047
+23BSAI048,Muhammad,Tayyab,muhammad.tayyab@ai.edu.pk,AI,1,0300000048
+23BSAI049,Majid,Hassan,majid.hassan@ai.edu.pk,AI,1,0300000049
+23BSAI050,Jotesh,Kumar,jotesh.kumar@ai.edu.pk,AI,1,0300000050
